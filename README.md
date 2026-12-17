@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm CJ 👋</h1>
 
 <p align="center">
-  <b>Founder @ <a href="https://www.rritjesade.com/">Rritje Sade</a></b> · Full-stack dev shipping web + iOS · CS student in Albania 🇦🇱
+  <b>Founder</b> · Full-stack dev shipping web + iOS · CS student in Albania 🇦🇱
 </p>
 
 <p align="center">
